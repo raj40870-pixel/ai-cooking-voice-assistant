@@ -1,3 +1,5 @@
+import io
+import speech_recognition as sr
 import streamlit as st
 import streamlit.components.v1 as components
 from matcher import build_conversational_reply, match_recipes
@@ -8,8 +10,23 @@ st.set_page_config(page_title="AI Cooking Assistant", page_icon="🍳", layout="
 st.title("AI Cooking Assistant Using Voice Commands")
 st.caption("Speak or type your available ingredients, filter by diet or prep time, and hear recipe suggestions aloud.")
 
+audio_data = st.audio_input("🎤 Speak your ingredients (click mic to record)")
+spoken_text = ""
+
+if audio_data is not None:
+    recognizer = sr.Recognizer()
+    try:
+        audio_bytes = io.BytesIO(audio_data.getvalue())
+        with sr.AudioFile(audio_bytes) as source:
+            audio = recognizer.record(source)
+        spoken_text = recognizer.recognize_google(audio, language="en-IN")
+        st.success(f"Heard: **{spoken_text}**")
+    except Exception:
+        st.warning("Could not clearly understand audio—please try speaking again or type below.")
+
 query = st.text_input(
     "Ingredients or Voice Command",
+    value=spoken_text,
     placeholder="e.g. I have paneer, tomato, onion in 25 minutes vegetarian",
 )
 
@@ -23,7 +40,7 @@ with col3:
 
 max_time = None if time_choice == "Any" else int(time_choice)
 
-if st.button("Find Recipes", type="primary") and query.strip():
+if (st.button("Find Recipes", type="primary") or spoken_text) and query.strip():
     parsed = parse_voice_command(query)
     active_diet = parsed["diet"] if (diet == "all" and parsed["diet"]) else diet
     active_time = parsed["max_time"] if (max_time is None and parsed["max_time"]) else max_time
