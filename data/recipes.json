@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "diet": "veg",
+    "prep_time_min": 25,
+    "calories": 380,
+    "ingredients": ["paneer", "tomato", "onion", "butter", "cream", "garlic", "ginger", "garam masala", "chili powder"],
+    "steps": [
+      "Saute chopped onion, ginger, garlic, and tomatoes in butter until soft, then blend into a smooth puree.",
+      "Cook the puree with chili powder and garam masala for 5 minutes.",
+      "Add paneer cubes and fresh cream, simmer for 5 minutes, and serve hot."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Aloo Jeera (Cumin Potatoes)",
+    "diet": "vegan",
+    "prep_time_min": 15,
+    "calories": 210,
+    "ingredients": ["potato", "cumin", "oil", "turmeric", "chili powder", "coriander", "salt"],
+    "steps": [
+      "Boil and cube the potatoes.",
+      "Heat oil, splutter cumin seeds, and add turmeric and chili powder.",
+      "Toss in the potatoes, season with salt, and garnish with fresh coriander."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Masala Omelette",
+    "diet": "non-veg",
+    "prep_time_min": 10,
+    "calories": 240,
+    "ingredients": ["egg", "onion", "tomato", "green chili", "coriander", "salt", "oil", "turmeric"],
+    "steps": [
+      "Whisk eggs with finely chopped onion, tomato, green chili, coriander, turmeric, and salt.",
+      "Pour into a heated oiled pan and cook evenly on both sides until golden."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tomato Garlic Pasta",
+    "diet": "vegan",
+    "prep_time_min": 20,
+    "calories": 340,
+    "ingredients": ["pasta", "tomato", "garlic", "olive oil", "basil", "salt", "black pepper"],
+    "steps": [
+      "Boil pasta in salted water until al dente.",
+      "Saute minced garlic in olive oil, add crushed tomatoes, salt, and pepper, and simmer for 8 minutes.",
+      "Toss pasta in the sauce and top with fresh basil."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Vegetable Fried Rice",
+    "diet": "vegan",
+    "prep_time_min": 18,
+    "calories": 310,
+    "ingredients": ["rice", "carrot", "peas", "onion", "garlic", "soy sauce", "oil", "black pepper"],
+    "steps": [
+      "Heat oil in a wok and stir-fry garlic, onion, carrots, and peas on high heat.",
+      "Add cooked rice, soy sauce, and black pepper, and toss well for 3 minutes."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dal Tadka",
+    "diet": "vegan",
+    "prep_time_min": 25,
+    "calories": 260,
+    "ingredients": ["lentils", "onion", "tomato", "garlic", "cumin", "turmeric", "oil", "chili powder"],
+    "steps": [
+      "Pressure cook lentils with turmeric and salt until soft.",
+      "Prepare a tadka in oil with cumin, garlic, onion, tomato, and chili powder.",
+      "Pour the tempering over the dal and simmer for 3 minutes."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Egg Bhurji (Indian Scrambled Eggs)",
+    "diet": "non-veg",
+    "prep_time_min": 12,
+    "calories": 250,
+    "ingredients": ["egg", "onion", "tomato", "green chili", "oil", "turmeric", "salt", "coriander"],
+    "steps": [
+      "Saute chopped onion, tomato, and green chili in oil with turmeric.",
+      "Crack in the eggs, scramble continuously on medium heat, and garnish with coriander."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Grilled Cheese Sandwich",
+    "diet": "veg",
+    "prep_time_min": 8,
+    "calories": 320,
+    "ingredients": ["bread", "cheese", "butter", "black pepper", "tomato"],
+    "steps": [
+      "Place cheese slices and thin tomato slices with pepper between buttered bread.",
+      "Toast on a skillet until golden brown and crispy on both sides."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Chickpea Salad Bowl",
+    "diet": "vegan",
+    "prep_time_min": 10,
+    "calories": 230,
+    "ingredients": ["chickpeas", "cucumber", "tomato", "onion", "lemon", "salt", "olive oil", "coriander"],
+    "steps": [
+      "Mix boiled chickpeas with diced cucumber, tomato, onion, and coriander.",
+      "Drizzle lemon juice and olive oil, season with salt, and toss well."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chicken Stir Fry",
+    "diet": "non-veg",
+    "prep_time_min": 22,
+    "calories": 390,
+    "ingredients": ["chicken", "bell pepper", "onion", "garlic", "soy sauce", "oil", "ginger", "black pepper"],
+    "steps": [
+      "Marinate sliced chicken with soy sauce, ginger, garlic, and pepper.",
+      "Stir-fry chicken in hot oil until cooked, add bell pepper and onion, and toss for 3 minutes."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Oats Banana Smoothie",
+    "diet": "veg",
+    "prep_time_min": 5,
+    "calories": 270,
+    "ingredients": ["oats", "banana", "milk", "honey", "cinnamon"],
+    "steps": [
+      "Add oats, sliced banana, milk, honey, and a pinch of cinnamon to a blender.",
+      "Blend until smooth and serve chilled."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Palak Paneer",
+    "diet": "veg",
+    "prep_time_min": 30,
+    "calories": 350,
+    "ingredients": ["spinach", "paneer", "onion", "tomato", "garlic", "ginger", "oil", "garam masala"],
+    "steps": [
+      "Blanch spinach leaves and blend into a smooth green puree.",
+      "Saute onion, ginger, garlic, and tomato, then stir in the spinach puree and garam masala.",
+      "Add paneer cubes and simmer for 5 minutes."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Poha (Flattened Rice)",
+    "diet": "vegan",
+    "prep_time_min": 12,
+    "calories": 220,
+    "ingredients": ["poha", "onion", "potato", "peanuts", "mustard seeds", "turmeric", "lemon", "oil"],
+    "steps": [
+      "Rinse poha and set aside to soften.",
+      "Temper mustard seeds and peanuts in oil, saute onion and diced potato with turmeric.",
+      "Mix in the poha, cook for 3 minutes, and finish with lemon juice."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Garlic Butter Rice",
+    "diet": "veg",
+    "prep_time_min": 12,
+    "calories": 290,
+    "ingredients": ["rice", "garlic", "butter", "salt", "black pepper", "coriander"],
+    "steps": [
+      "Melt butter in a pan and saute minced garlic until fragrant.",
+      "Toss in cooked rice, salt, and black pepper, and garnish with coriander."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Mushroom Masala",
+    "diet": "vegan",
+    "prep_time_min": 25,
+    "calories": 240,
+    "ingredients": ["mushroom", "onion", "tomato", "garlic", "ginger", "garam masala", "oil", "turmeric"],
+    "steps": [
+      "Saute onion, ginger, garlic, and tomatoes with turmeric and garam masala.",
+      "Add sliced mushrooms and cook covered for 8 minutes until tender."
+    ]
+  }
+]
